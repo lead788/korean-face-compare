@@ -1,0 +1,53 @@
+{
+  "name": "korean-face-compare",
+  "version": "1.0.0",
+  "description": "이미지 속 얼굴을 인식하고 두 얼굴의 유사도를 비교하며 모자이크 처리하는 Node.js 라이브러리 | Detect faces, compare two faces and blur faces in images.",
+  "keywords": [
+    "korean",
+    "korea",
+    "face-detection",
+    "face-similarity",
+    "face-blur",
+    "얼굴인식",
+    "얼굴유사도",
+    "얼굴비교",
+    "얼굴모자이크",
+    "이미지처리",
+    "본인확인보조",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/face_similarity?utm_source=npm&utm_medium=lib&utm_campaign=korean-face-compare",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-face-compare.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-face-compare/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
