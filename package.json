@@ -1,6 +1,6 @@
 {
   "name": "korean-face-compare",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "이미지 속 얼굴을 인식하고 두 얼굴의 유사도를 비교하며 모자이크 처리하는 Node.js 라이브러리 | Detect faces, compare two faces and blur faces in images.",
   "keywords": [
     "korean",
